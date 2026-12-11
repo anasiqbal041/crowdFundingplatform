@@ -17,4 +17,4 @@ const CustomButton = ({ btnType = "button", title, handleClick, styles = "", var
   );
 };
 
-export default CustomButton;
+export default CustomButton; 
