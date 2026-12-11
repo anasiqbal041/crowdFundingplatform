@@ -1,6 +1,6 @@
 const hre = require("hardhat");
 
-async function main() {
+async function main() {  
   const platformTax = 0; // 0% fee — 100% goes to campaign creators
 
   console.log("Deploying CrowdFunding contract...");
