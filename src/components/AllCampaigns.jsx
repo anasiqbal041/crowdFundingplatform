@@ -19,7 +19,7 @@ const AllCampaigns = ({ isLoading, campaigns = [] }) => {
               {...campaign}
               handleClick={() => router.push(`/campaign-details/${campaign.pId}`)}
             />
-          ))
+          )) 
         )}
       </div>
     </div>
