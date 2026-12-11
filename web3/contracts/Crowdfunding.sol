@@ -7,7 +7,7 @@ import "@openzeppelin/contracts/utils/math/SafeMath.sol";
 /// @title The crowdfunding platform
 /// @author Hassan shakil
 /// @dev This is a crowdfunding smart contract.
-contract CrowdFunding is Ownable {
+contract CrowdFunding is Ownable { 
     using SafeMath for uint256;
     /// Structure of each FAQ item
     struct FAQ {
