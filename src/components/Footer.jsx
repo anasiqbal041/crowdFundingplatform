@@ -3,6 +3,7 @@
 import Link from "next/link";
 import PlatformLogo from "./PlatformLogo";
 
+
 const PLATFORM = [["Explore Projects", "/"], ["Start Campaign", "/create-campaign"], ["How It Works", "/how-it-works"], ["About Us", "/about"]];
 const SUPPORT  = [["Help Center", "/help-and-support"], ["Contact Us", "/contact"], ["Trust & Safety", "/trust-and-safety"], ["Community", "/community-guidelines"]];
 const LEGAL    = [["Privacy Policy", "/privacy-policy"], ["Terms of Use", "/terms-of-use"]];
