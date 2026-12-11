@@ -23,7 +23,7 @@ export const getReplacementImage = (title, original) => {
   for (const [key, img] of Object.entries(IMAGE_REPLACEMENTS)) {
     if (n.includes(key) || key.includes(n)) return img;
   }
-  return original;
+   return original;
 };
 
 export const applyCampaignImageReplacement = (campaign) =>
