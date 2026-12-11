@@ -23,7 +23,7 @@ const BacktheProject = () => (
         className="mt-6 inline-block text-sm font-semibold tracking-wider text-[#8c6dfd] hover:text-[#7868b3] transition-colors"
       >
         LEARN ABOUT CROWDFUNDING →
-      </Link>
+      </Link> 
     </div>
 
     {/* Right image */}
