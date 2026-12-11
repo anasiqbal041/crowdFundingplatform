@@ -19,6 +19,7 @@ const DisplayCampaigns = ({ title, isLoading, campaigns = [] }) => {
   const router = useRouter();
   const [startIndex, setStartIndex] = useState(0);
   const [pageSize, setPageSize] = useState(8);
+  
 
   useEffect(() => {
     setPageSize(getPageSize());
