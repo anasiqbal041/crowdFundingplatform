@@ -1,5 +1,5 @@
 import mongoose from "mongoose";
-
+ 
 const commentSchema = new mongoose.Schema({
   article_id: { type: String, required: true, trim: true },
   body: { type: String, required: true, trim: true },
