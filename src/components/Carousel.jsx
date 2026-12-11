@@ -3,7 +3,7 @@
 import { useState, useEffect, useCallback } from "react";
 import { ChevronLeft, ChevronRight } from "./Icons";
 import { useStateContext } from "@/context";
-import { getReplacementImage } from "@/utils/imageReplacer";
+import { getReplacementImage } from "@/utils/imageReplacer"; 
 
 const Carousel = ({ autoPlayInterval = 5000 }) => {
   const { contract, getCampaigns } = useStateContext();
